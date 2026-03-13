@@ -1,0 +1,15 @@
+spring.application.name=nscop3
+
+spring.datasource.url=${spring_datasource_url}
+spring.datasource.driver-class-name=oracle.jdbc.driver.OracleDriver
+spring.datasource.username=${spring_datasource_username}
+spring.datasource.password=${spring_datasource_password}
+
+clave.encriptacion=${clave_encriptacion}
+
+rhows.url=${rhows_url}
+rhows.token=${rhows_token}
+
+url.front.end=${url_front_end}
+
+spring.datasource.jndi-name=java:comp/env/jdbc/scopDS
